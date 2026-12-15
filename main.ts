@@ -26,7 +26,7 @@ const tierLine = (t: Tier) =>
   `${t.name}: ${t.notes.map(([note, g]) => `${note} ${fmt(g)}`).join(", ")}.`;
 
 const lines = [
-  "Kitchen La Vie (inspired-by La Vie Est Belle, public notes only): 100g at 12%.",
+  "Kitchen La Vie (inspired-by La Vie Est Belle, public notes only): 100g, 12% eau de parfum.",
   "Use cosmetic fragrance oils/absolutes, not food extracts; weigh on a 0.1g scale.",
   ...tiers.map(tierLine),
   `Perfumer's alcohol ${fmt(alcoholG)}. Oils ${fmt(oilTotal)} + alcohol ${fmt(alcoholG)} = ${fmt(BATCH_G)}.`,
